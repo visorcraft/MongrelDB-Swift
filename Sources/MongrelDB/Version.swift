@@ -1,4 +1,4 @@
 /// Client library version (aligned with the MongrelDB train).
 public enum MongrelDBVersion {
-    public static let string = "0.71.1"
+    public static let string = "0.72.0"
 }
